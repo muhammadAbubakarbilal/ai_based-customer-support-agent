@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+venv/
+ENV/
+.env.*
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Data files
+*.csv
+*.json
+*.xlsx
+*.db
+*.sqlite
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Others
+*.bak
+*.tmp
+*.swp
+
+# Model files
+*.pt
+*.h5
+*.ckpt
+
+# Test outputs
+htmlcov/
+coverage.xml
+*.cover
+
+# Build
+build/
+dist/
+*.egg-info/
